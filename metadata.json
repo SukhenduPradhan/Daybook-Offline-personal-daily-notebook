@@ -1,0 +1,6 @@
+{
+  "name": "Daybook",
+  "description": "An offline-first personal daily notebook PWA for notes, tasks, and calendar reminders stored locally in IndexedDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
